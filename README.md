@@ -219,6 +219,7 @@ Format: `Title - venue/year. Why it matters for self-evolving agent security.`
 
 ### Defenses, Benchmarks, and Verification
 
+- [Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](https://arxiv.org/abs/2612.07857v2) - arXiv 2026. Measures policy-denied disclosure from benign cross-context reuse of learned memory and procedures, and evaluates a selector that restricts reuse to authorized contexts.
 - [Safe LoRA: The Silver Lining of Reducing Safety Risks when Fine-Tuning Large Language Models](https://arxiv.org/abs/2405.16833) - NeurIPS 2024. Safer adaptation via LoRA constraints.
 - [TrustAgent: Towards Safe and Trustworthy LLM-based Agents](https://arxiv.org/abs/2402.01586) - arXiv 2024. Trustworthy agent framework.
 - [GuardAgent: Safeguard LLM Agents by a Guard Agent via Knowledge-Driven Reasoning](https://arxiv.org/abs/2406.09187) - arXiv 2024. Guard-agent architecture for agent safety.
